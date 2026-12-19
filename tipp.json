@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-19T09:45:22+00:00",
+ "stand": "2026-12-19T13:42:11+00:00",
  "spieltag": 14,
- "prognose_stand_vom": "2026-12-18T09:56:26+00:00",
+ "prognose_stand_vom": "2026-12-19T09:45:57+00:00",
  "spiele": [
   {
    "heim": "Elversberg",
@@ -13,19 +13,19 @@
    "heim": "Mainz",
    "gast": "Köln",
    "anpfiff": "2026-12-19T14:30:00Z",
-   "aufstellung_bekannt": false
+   "aufstellung_bekannt": true
   },
   {
    "heim": "Augsburg",
    "gast": "Paderborn",
    "anpfiff": "2026-12-19T14:30:00Z",
-   "aufstellung_bekannt": false
+   "aufstellung_bekannt": true
   },
   {
    "heim": "Leverkusen",
    "gast": "Frankfurt",
    "anpfiff": "2026-12-19T14:30:00Z",
-   "aufstellung_bekannt": false
+   "aufstellung_bekannt": true
   },
   {
    "heim": "Leipzig",
@@ -80,30 +80,30 @@
     ],
     "hinweis": "Nur die Konferenz am Samstag 15:30, Bank zählt nicht, Umbauen bis Anpfiff"
    },
-   "spieler_im_pool": 172,
+   "spieler_im_pool": 109,
    "formationsvergleich": {
     "1-1-3": {
-     "erwartet": 812,
+     "erwartet": 881,
      "erlaubt": false
     },
     "1-2-2": {
-     "erwartet": 847,
+     "erwartet": 924,
      "erlaubt": true
     },
     "1-3-1": {
-     "erwartet": 878,
+     "erwartet": 946,
      "erlaubt": false
     },
     "2-1-2": {
-     "erwartet": 831,
+     "erwartet": 908,
      "erlaubt": true
     },
     "2-2-1": {
-     "erwartet": 862,
+     "erwartet": 934,
      "erlaubt": true
     },
     "3-1-1": {
-     "erwartet": 838,
+     "erwartet": 918,
      "erlaubt": false
     }
    },
@@ -111,9 +111,9 @@
     "Ausgewogen": {
      "formation": "2-2-1",
      "kapitaen": "Aleix García",
-     "preis_mio": 143.7,
-     "erwartet_gesamt": 862,
-     "streuung_ungefaehr": 133.0,
+     "preis_mio": 123.0,
+     "erwartet_gesamt": 934,
+     "streuung_ungefaehr": 138.0,
      "spieler": [
       {
        "name": "Nahuel Noll",
@@ -121,41 +121,41 @@
        "team_name": "Paderborn",
        "gegner": "Augsburg",
        "heim": false,
-       "preis": 17.8,
-       "erwartet": 106,
+       "preis": 17.9,
+       "erwartet": 115,
        "streuung": 48,
        "einsatzchance": 0.92,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
-       "name": "Maximilian Rohr",
+       "name": "Juma Bah",
        "pos": 2,
-       "team_name": "Elversberg",
-       "gegner": "Hamburg",
+       "team_name": "Augsburg",
+       "gegner": "Paderborn",
        "heim": true,
-       "preis": 16.1,
-       "erwartet": 106,
-       "streuung": 43,
-       "einsatzchance": 0.87,
+       "preis": 12.4,
+       "erwartet": 127,
+       "streuung": 51,
+       "einsatzchance": 0.78,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
-       "name": "Borna Sosa",
+       "name": "Jeremiaha Maluze",
        "pos": 2,
-       "team_name": "Köln",
-       "gegner": "Mainz",
+       "team_name": "Frankfurt",
+       "gegner": "Leverkusen",
        "heim": false,
-       "preis": 15.1,
-       "erwartet": 91,
-       "streuung": 46,
-       "einsatzchance": 0.85,
+       "preis": 8.9,
+       "erwartet": 106,
+       "streuung": 42,
+       "einsatzchance": 0.6,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
        "name": "Aleix García",
@@ -163,24 +163,24 @@
        "team_name": "Leverkusen",
        "gegner": "Frankfurt",
        "heim": true,
-       "preis": 42.2,
-       "erwartet": 164,
+       "preis": 42.3,
+       "erwartet": 173,
        "streuung": 59,
        "einsatzchance": 0.93,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
-       "name": "Fabian Rieder",
+       "name": "Lukas Emanuel Petkov",
        "pos": 3,
-       "team_name": "Augsburg",
-       "gegner": "Paderborn",
+       "team_name": "Elversberg",
+       "gegner": "Hamburg",
        "heim": true,
-       "preis": 27.0,
-       "erwartet": 129,
-       "streuung": 62,
-       "einsatzchance": 0.91,
+       "preis": 16.0,
+       "erwartet": 122,
+       "streuung": 68,
+       "einsatzchance": 0.89,
        "liga_insider": 1,
        "status": 0,
        "aufstellung": null
@@ -192,21 +192,21 @@
        "gegner": "Köln",
        "heim": true,
        "preis": 25.6,
-       "erwartet": 103,
+       "erwartet": 117,
        "streuung": 65,
        "einsatzchance": 0.82,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       }
      ]
     },
     "Ausgewogen_ohne_Ligainsider_4_5": {
      "formation": "2-2-1",
      "kapitaen": "Aleix García",
-     "preis_mio": 143.7,
-     "erwartet_gesamt": 862,
-     "streuung_ungefaehr": 133.0,
+     "preis_mio": 123.0,
+     "erwartet_gesamt": 934,
+     "streuung_ungefaehr": 138.0,
      "spieler": [
       {
        "name": "Nahuel Noll",
@@ -214,41 +214,41 @@
        "team_name": "Paderborn",
        "gegner": "Augsburg",
        "heim": false,
-       "preis": 17.8,
-       "erwartet": 106,
+       "preis": 17.9,
+       "erwartet": 115,
        "streuung": 48,
        "einsatzchance": 0.92,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
-       "name": "Maximilian Rohr",
+       "name": "Juma Bah",
        "pos": 2,
-       "team_name": "Elversberg",
-       "gegner": "Hamburg",
+       "team_name": "Augsburg",
+       "gegner": "Paderborn",
        "heim": true,
-       "preis": 16.1,
-       "erwartet": 106,
-       "streuung": 43,
-       "einsatzchance": 0.87,
+       "preis": 12.4,
+       "erwartet": 127,
+       "streuung": 51,
+       "einsatzchance": 0.78,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
-       "name": "Borna Sosa",
+       "name": "Jeremiaha Maluze",
        "pos": 2,
-       "team_name": "Köln",
-       "gegner": "Mainz",
+       "team_name": "Frankfurt",
+       "gegner": "Leverkusen",
        "heim": false,
-       "preis": 15.1,
-       "erwartet": 91,
-       "streuung": 46,
-       "einsatzchance": 0.85,
+       "preis": 8.9,
+       "erwartet": 106,
+       "streuung": 42,
+       "einsatzchance": 0.6,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
        "name": "Aleix García",
@@ -256,24 +256,24 @@
        "team_name": "Leverkusen",
        "gegner": "Frankfurt",
        "heim": true,
-       "preis": 42.2,
-       "erwartet": 164,
+       "preis": 42.3,
+       "erwartet": 173,
        "streuung": 59,
        "einsatzchance": 0.93,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
-       "name": "Fabian Rieder",
+       "name": "Lukas Emanuel Petkov",
        "pos": 3,
-       "team_name": "Augsburg",
-       "gegner": "Paderborn",
+       "team_name": "Elversberg",
+       "gegner": "Hamburg",
        "heim": true,
-       "preis": 27.0,
-       "erwartet": 129,
-       "streuung": 62,
-       "einsatzchance": 0.91,
+       "preis": 16.0,
+       "erwartet": 122,
+       "streuung": 68,
+       "einsatzchance": 0.89,
        "liga_insider": 1,
        "status": 0,
        "aufstellung": null
@@ -285,21 +285,21 @@
        "gegner": "Köln",
        "heim": true,
        "preis": 25.6,
-       "erwartet": 103,
+       "erwartet": 117,
        "streuung": 65,
        "einsatzchance": 0.82,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       }
      ]
     },
     "Sicher": {
      "formation": "2-2-1",
      "kapitaen": "Aleix García",
-     "preis_mio": 143.7,
-     "erwartet_gesamt": 862,
-     "streuung_ungefaehr": 133.0,
+     "preis_mio": 134.3,
+     "erwartet_gesamt": 930,
+     "streuung_ungefaehr": 126.0,
      "spieler": [
       {
        "name": "Nahuel Noll",
@@ -307,13 +307,13 @@
        "team_name": "Paderborn",
        "gegner": "Augsburg",
        "heim": false,
-       "preis": 17.8,
-       "erwartet": 106,
+       "preis": 17.9,
+       "erwartet": 115,
        "streuung": 48,
        "einsatzchance": 0.92,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
        "name": "Maximilian Rohr",
@@ -321,7 +321,7 @@
        "team_name": "Elversberg",
        "gegner": "Hamburg",
        "heim": true,
-       "preis": 16.1,
+       "preis": 16.2,
        "erwartet": 106,
        "streuung": 43,
        "einsatzchance": 0.87,
@@ -330,18 +330,18 @@
        "aufstellung": null
       },
       {
-       "name": "Borna Sosa",
+       "name": "Jeremiaha Maluze",
        "pos": 2,
-       "team_name": "Köln",
-       "gegner": "Mainz",
+       "team_name": "Frankfurt",
+       "gegner": "Leverkusen",
        "heim": false,
-       "preis": 15.1,
-       "erwartet": 91,
-       "streuung": 46,
-       "einsatzchance": 0.85,
+       "preis": 8.9,
+       "erwartet": 106,
+       "streuung": 42,
+       "einsatzchance": 0.6,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
        "name": "Aleix García",
@@ -349,50 +349,50 @@
        "team_name": "Leverkusen",
        "gegner": "Frankfurt",
        "heim": true,
-       "preis": 42.2,
-       "erwartet": 164,
+       "preis": 42.3,
+       "erwartet": 173,
        "streuung": 59,
        "einsatzchance": 0.93,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
-       "name": "Fabian Rieder",
+       "name": "Nadiem Amiri",
        "pos": 3,
-       "team_name": "Augsburg",
-       "gegner": "Paderborn",
-       "heim": true,
-       "preis": 27.0,
-       "erwartet": 129,
-       "streuung": 62,
-       "einsatzchance": 0.91,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": null
-      },
-      {
-       "name": "Phillip Tietz",
-       "pos": 4,
        "team_name": "Mainz",
        "gegner": "Köln",
        "heim": true,
-       "preis": 25.6,
-       "erwartet": 103,
-       "streuung": 65,
-       "einsatzchance": 0.82,
+       "preis": 28.7,
+       "erwartet": 139,
+       "streuung": 56,
+       "einsatzchance": 0.89,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
+      },
+      {
+       "name": "Michael Gregoritsch",
+       "pos": 4,
+       "team_name": "Augsburg",
+       "gegner": "Paderborn",
+       "heim": true,
+       "preis": 20.4,
+       "erwartet": 117,
+       "streuung": 59,
+       "einsatzchance": 0.56,
+       "liga_insider": 2,
+       "status": 0,
+       "aufstellung": "Startelf"
       }
      ]
     },
     "Mutig": {
      "formation": "2-2-1",
      "kapitaen": "Aleix García",
-     "preis_mio": 142.5,
-     "erwartet_gesamt": 859,
-     "streuung_ungefaehr": 136.0,
+     "preis_mio": 129.4,
+     "erwartet_gesamt": 933,
+     "streuung_ungefaehr": 139.0,
      "spieler": [
       {
        "name": "Nahuel Noll",
@@ -400,27 +400,27 @@
        "team_name": "Paderborn",
        "gegner": "Augsburg",
        "heim": false,
-       "preis": 17.8,
-       "erwartet": 106,
+       "preis": 17.9,
+       "erwartet": 115,
        "streuung": 48,
        "einsatzchance": 0.92,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
-       "name": "Felix Keidel",
+       "name": "Juma Bah",
        "pos": 2,
-       "team_name": "Elversberg",
-       "gegner": "Hamburg",
+       "team_name": "Augsburg",
+       "gegner": "Paderborn",
        "heim": true,
-       "preis": 14.9,
-       "erwartet": 102,
+       "preis": 12.4,
+       "erwartet": 127,
        "streuung": 51,
-       "einsatzchance": 0.87,
+       "einsatzchance": 0.78,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
        "name": "Borna Sosa",
@@ -428,13 +428,13 @@
        "team_name": "Köln",
        "gegner": "Mainz",
        "heim": false,
-       "preis": 15.1,
-       "erwartet": 91,
+       "preis": 15.2,
+       "erwartet": 105,
        "streuung": 46,
        "einsatzchance": 0.85,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
        "name": "Aleix García",
@@ -442,24 +442,24 @@
        "team_name": "Leverkusen",
        "gegner": "Frankfurt",
        "heim": true,
-       "preis": 42.2,
-       "erwartet": 164,
+       "preis": 42.3,
+       "erwartet": 173,
        "streuung": 59,
        "einsatzchance": 0.93,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       },
       {
-       "name": "Fabian Rieder",
+       "name": "Lukas Emanuel Petkov",
        "pos": 3,
-       "team_name": "Augsburg",
-       "gegner": "Paderborn",
+       "team_name": "Elversberg",
+       "gegner": "Hamburg",
        "heim": true,
-       "preis": 27.0,
-       "erwartet": 129,
-       "streuung": 62,
-       "einsatzchance": 0.91,
+       "preis": 16.0,
+       "erwartet": 122,
+       "streuung": 68,
+       "einsatzchance": 0.89,
        "liga_insider": 1,
        "status": 0,
        "aufstellung": null
@@ -471,12 +471,12 @@
        "gegner": "Köln",
        "heim": true,
        "preis": 25.6,
-       "erwartet": 103,
+       "erwartet": 117,
        "streuung": 65,
        "einsatzchance": 0.82,
        "liga_insider": 1,
        "status": 0,
-       "aufstellung": null
+       "aufstellung": "Startelf"
       }
      ]
     }
@@ -484,28 +484,40 @@
    "top5_je_position": {
     "Torwart": [
      {
+      "name": "Robin Zentner",
+      "verein": "Mainz",
+      "gegner": "Köln",
+      "heim": true,
+      "preis": 11.5,
+      "erwartet": 115,
+      "streuung": 47,
+      "einsatzchance": 0.84,
+      "liga_insider": 1,
+      "aufstellung": "Startelf"
+     },
+     {
       "name": "Nahuel Noll",
       "verein": "Paderborn",
       "gegner": "Augsburg",
       "heim": false,
-      "preis": 17.8,
-      "erwartet": 106,
+      "preis": 17.9,
+      "erwartet": 115,
       "streuung": 48,
       "einsatzchance": 0.92,
       "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
      },
      {
       "name": "Finn Dahmen",
       "verein": "Augsburg",
       "gegner": "Paderborn",
       "heim": true,
-      "preis": 15.0,
-      "erwartet": 105,
+      "preis": 15.1,
+      "erwartet": 115,
       "streuung": 50,
       "einsatzchance": 0.91,
       "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
      },
      {
       "name": "Mark Flekken",
@@ -513,35 +525,23 @@
       "gegner": "Frankfurt",
       "heim": true,
       "preis": 10.7,
-      "erwartet": 100,
+      "erwartet": 110,
       "streuung": 50,
       "einsatzchance": 0.91,
       "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
      },
      {
-      "name": "Robin Zentner",
-      "verein": "Mainz",
-      "gegner": "Köln",
-      "heim": true,
-      "preis": 11.5,
-      "erwartet": 98,
+      "name": "Ron-Robert Zieler",
+      "verein": "Köln",
+      "gegner": "Mainz",
+      "heim": false,
+      "preis": 2.4,
+      "erwartet": 107,
       "streuung": 47,
-      "einsatzchance": 0.84,
+      "einsatzchance": 0.53,
       "liga_insider": 1,
-      "aufstellung": null
-     },
-     {
-      "name": "Nicolas Kristof",
-      "verein": "Elversberg",
-      "gegner": "Hamburg",
-      "heim": true,
-      "preis": 10.1,
-      "erwartet": 98,
-      "streuung": 46,
-      "einsatzchance": 0.9,
-      "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
      }
     ],
     "Abwehr": [
@@ -550,60 +550,60 @@
       "verein": "Leverkusen",
       "gegner": "Frankfurt",
       "heim": true,
-      "preis": 30.2,
-      "erwartet": 135,
+      "preis": 30.3,
+      "erwartet": 146,
       "streuung": 53,
       "einsatzchance": 0.9,
       "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
      },
      {
       "name": "Edmond Tapsoba",
       "verein": "Leverkusen",
       "gegner": "Frankfurt",
       "heim": true,
-      "preis": 26.6,
-      "erwartet": 127,
+      "preis": 26.7,
+      "erwartet": 139,
       "streuung": 46,
       "einsatzchance": 0.9,
       "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
      },
      {
       "name": "Jarell Quansah",
       "verein": "Leverkusen",
       "gegner": "Frankfurt",
       "heim": true,
-      "preis": 24.1,
-      "erwartet": 119,
+      "preis": 24.2,
+      "erwartet": 129,
       "streuung": 51,
       "einsatzchance": 0.9,
       "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
      },
      {
-      "name": "Anthony Caci",
-      "verein": "Mainz",
-      "gegner": "Köln",
+      "name": "Juma Bah",
+      "verein": "Augsburg",
+      "gegner": "Paderborn",
       "heim": true,
-      "preis": 19.6,
-      "erwartet": 109,
-      "streuung": 52,
-      "einsatzchance": 0.89,
+      "preis": 12.4,
+      "erwartet": 127,
+      "streuung": 51,
+      "einsatzchance": 0.78,
       "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
      },
      {
       "name": "Stefan Posch",
       "verein": "Mainz",
       "gegner": "Köln",
       "heim": true,
-      "preis": 10.4,
-      "erwartet": 108,
+      "preis": 10.6,
+      "erwartet": 121,
       "streuung": 45,
       "einsatzchance": 0.87,
       "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
      }
     ],
     "Mittelfeld": [
@@ -612,36 +612,24 @@
       "verein": "Leverkusen",
       "gegner": "Frankfurt",
       "heim": true,
-      "preis": 42.2,
-      "erwartet": 164,
+      "preis": 42.3,
+      "erwartet": 173,
       "streuung": 59,
       "einsatzchance": 0.93,
       "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
      },
      {
       "name": "Ibrahim Maza",
       "verein": "Leverkusen",
       "gegner": "Frankfurt",
       "heim": true,
-      "preis": 36.1,
-      "erwartet": 135,
-      "streuung": 69,
+      "preis": 36.2,
+      "erwartet": 147,
+      "streuung": 70,
       "einsatzchance": 0.9,
       "liga_insider": 1,
-      "aufstellung": null
-     },
-     {
-      "name": "Fabian Rieder",
-      "verein": "Augsburg",
-      "gegner": "Paderborn",
-      "heim": true,
-      "preis": 27.0,
-      "erwartet": 129,
-      "streuung": 62,
-      "einsatzchance": 0.91,
-      "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
      },
      {
       "name": "Nadiem Amiri",
@@ -649,19 +637,31 @@
       "gegner": "Köln",
       "heim": true,
       "preis": 28.7,
-      "erwartet": 128,
+      "erwartet": 139,
       "streuung": 56,
       "einsatzchance": 0.89,
       "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
+     },
+     {
+      "name": "Fabian Rieder",
+      "verein": "Augsburg",
+      "gegner": "Paderborn",
+      "heim": true,
+      "preis": 27.1,
+      "erwartet": 139,
+      "streuung": 63,
+      "einsatzchance": 0.91,
+      "liga_insider": 1,
+      "aufstellung": "Startelf"
      },
      {
       "name": "Lukas Emanuel Petkov",
       "verein": "Elversberg",
       "gegner": "Hamburg",
       "heim": true,
-      "preis": 15.8,
-      "erwartet": 121,
+      "preis": 16.0,
+      "erwartet": 122,
       "streuung": 68,
       "einsatzchance": 0.89,
       "liga_insider": 1,
@@ -670,28 +670,40 @@
     ],
     "Sturm": [
      {
-      "name": "Afonso Moreira",
-      "verein": "Leverkusen",
-      "gegner": "Frankfurt",
-      "heim": true,
-      "preis": 21.3,
-      "erwartet": 123,
-      "streuung": 70,
-      "einsatzchance": 0.88,
-      "liga_insider": 1,
-      "aufstellung": null
-     },
-     {
       "name": "Patrik Schick",
       "verein": "Leverkusen",
       "gegner": "Frankfurt",
       "heim": true,
-      "preis": 35.8,
-      "erwartet": 106,
+      "preis": 35.9,
+      "erwartet": 147,
       "streuung": 74,
       "einsatzchance": 0.62,
       "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
+     },
+     {
+      "name": "Afonso Moreira",
+      "verein": "Leverkusen",
+      "gegner": "Frankfurt",
+      "heim": true,
+      "preis": 21.5,
+      "erwartet": 135,
+      "streuung": 70,
+      "einsatzchance": 0.88,
+      "liga_insider": 1,
+      "aufstellung": "Startelf"
+     },
+     {
+      "name": "Michael Gregoritsch",
+      "verein": "Augsburg",
+      "gegner": "Paderborn",
+      "heim": true,
+      "preis": 20.4,
+      "erwartet": 117,
+      "streuung": 59,
+      "einsatzchance": 0.56,
+      "liga_insider": 2,
+      "aufstellung": "Startelf"
      },
      {
       "name": "Phillip Tietz",
@@ -699,41 +711,40 @@
       "gegner": "Köln",
       "heim": true,
       "preis": 25.6,
-      "erwartet": 103,
+      "erwartet": 117,
       "streuung": 65,
       "einsatzchance": 0.82,
       "liga_insider": 1,
-      "aufstellung": null
-     },
-     {
-      "name": "Anton Kade",
-      "verein": "Augsburg",
-      "gegner": "Paderborn",
-      "heim": true,
-      "preis": 17.1,
-      "erwartet": 98,
-      "streuung": 64,
-      "einsatzchance": 0.8,
-      "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
      },
      {
       "name": "Moussa Diaby",
       "verein": "Leverkusen",
       "gegner": "Frankfurt",
       "heim": true,
-      "preis": 19.9,
-      "erwartet": 92,
+      "preis": 20.0,
+      "erwartet": 117,
       "streuung": 62,
       "einsatzchance": 0.73,
       "liga_insider": 1,
-      "aufstellung": null
+      "aufstellung": "Startelf"
      }
     ]
    }
   }
  ],
  "preis_leistung_top": [
+  {
+   "name": "Ron-Robert Zieler",
+   "pos": 1,
+   "team_name": "Köln",
+   "gegner": "Mainz",
+   "preis": 2.4,
+   "erwartet": 107,
+   "streuung": 47,
+   "einsatzchance": 0.53,
+   "liga_insider": 1
+  },
   {
    "name": "Woo-Yeong Jeong",
    "pos": 3,
@@ -750,10 +761,21 @@
    "pos": 2,
    "team_name": "Freiburg",
    "gegner": "Stuttgart",
-   "preis": 0.9,
+   "preis": 1.0,
    "erwartet": 54,
    "streuung": 36,
    "einsatzchance": 0.59,
+   "liga_insider": 3
+  },
+  {
+   "name": "Silvan Widmer",
+   "pos": 2,
+   "team_name": "Mainz",
+   "gegner": "Köln",
+   "preis": 1.9,
+   "erwartet": 76,
+   "streuung": 37,
+   "einsatzchance": 0.62,
    "liga_insider": 3
   },
   {
@@ -761,11 +783,11 @@
    "pos": 1,
    "team_name": "Stuttgart",
    "gegner": "Freiburg",
-   "preis": 1.1,
+   "preis": 1.2,
    "erwartet": 49,
    "streuung": 43,
    "einsatzchance": 0.55,
-   "liga_insider": 4
+   "liga_insider": 5
   },
   {
    "name": "Luca Sirch",
@@ -779,58 +801,47 @@
    "liga_insider": 3
   },
   {
-   "name": "Ron-Robert Zieler",
-   "pos": 1,
-   "team_name": "Köln",
-   "gegner": "Mainz",
-   "preis": 2.1,
-   "erwartet": 58,
-   "streuung": 47,
-   "einsatzchance": 0.53,
-   "liga_insider": 1
-  },
-  {
    "name": "Lucas Höler",
    "pos": 4,
    "team_name": "Freiburg",
    "gegner": "Stuttgart",
-   "preis": 1.5,
+   "preis": 1.4,
    "erwartet": 44,
    "streuung": 42,
    "einsatzchance": 0.55,
    "liga_insider": 3
   },
   {
-   "name": "Silvan Widmer",
-   "pos": 2,
-   "team_name": "Mainz",
-   "gegner": "Köln",
-   "preis": 2.0,
-   "erwartet": 54,
-   "streuung": 37,
-   "einsatzchance": 0.62,
+   "name": "Ísak Jóhannesson",
+   "pos": 3,
+   "team_name": "Köln",
+   "gegner": "Mainz",
+   "preis": 3.1,
+   "erwartet": 68,
+   "streuung": 38,
+   "einsatzchance": 0.7,
    "liga_insider": 3
   },
   {
-   "name": "Rodrigo Ribeiro",
-   "pos": 4,
-   "team_name": "Augsburg",
-   "gegner": "Paderborn",
-   "preis": 2.2,
-   "erwartet": 53,
-   "streuung": 47,
-   "einsatzchance": 0.6,
-   "liga_insider": 4
+   "name": "Felix Götze",
+   "pos": 2,
+   "team_name": "Paderborn",
+   "gegner": "Augsburg",
+   "preis": 3.1,
+   "erwartet": 66,
+   "streuung": 36,
+   "einsatzchance": 0.55,
+   "liga_insider": 2
   },
   {
-   "name": "Robin Hranác",
-   "pos": 2,
-   "team_name": "Hoffenheim",
-   "gegner": "Union Berlin",
-   "preis": 2.5,
-   "erwartet": 52,
-   "streuung": 32,
-   "einsatzchance": 0.5,
+   "name": "Eric Martel",
+   "pos": 3,
+   "team_name": "Mainz",
+   "gegner": "Köln",
+   "preis": 4.9,
+   "erwartet": 90,
+   "streuung": 45,
+   "einsatzchance": 0.62,
    "liga_insider": 1
   },
   {
@@ -838,33 +849,22 @@
    "pos": 3,
    "team_name": "Elversberg",
    "gegner": "Hamburg",
-   "preis": 2.6,
+   "preis": 2.9,
    "erwartet": 54,
    "streuung": 41,
    "einsatzchance": 0.51,
    "liga_insider": 2
   },
   {
-   "name": "Dan-Axel Zagadou",
+   "name": "Marvin Friedrich",
    "pos": 2,
-   "team_name": "Stuttgart",
-   "gegner": "Freiburg",
-   "preis": 3.0,
-   "erwartet": 58,
+   "team_name": "Union Berlin",
+   "gegner": "Hoffenheim",
+   "preis": 2.9,
+   "erwartet": 53,
    "streuung": 36,
-   "einsatzchance": 0.52,
-   "liga_insider": 3
-  },
-  {
-   "name": "Hee-Chan Hwang",
-   "pos": 4,
-   "team_name": "Schalke",
-   "gegner": "M'gladbach",
-   "preis": 3.3,
-   "erwartet": 61,
-   "streuung": 47,
-   "einsatzchance": 0.62,
-   "liga_insider": 2
+   "einsatzchance": 0.64,
+   "liga_insider": 1
   }
  ],
  "hinweise": [
