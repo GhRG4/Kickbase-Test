@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T22:08:07+00:00",
+ "stand": "2026-12-20T08:51:32+00:00",
  "spieltag": 14,
  "prognose_stand_vom": "2026-12-19T09:45:57+00:00",
  "spiele": [
@@ -145,7 +145,7 @@
    "team_name": "M'gladbach",
    "gegner": "Schalke",
    "preis": 4.2,
-   "erwartet": 70,
+   "erwartet": 71,
    "streuung": 40,
    "einsatzchance": 0.85,
    "liga_insider": 3
@@ -190,7 +190,7 @@
    "gegner": "Hoffenheim",
    "preis": 4.2,
    "erwartet": 61,
-   "streuung": 56,
+   "streuung": 55,
    "einsatzchance": 0.68,
    "liga_insider": 2
   }
