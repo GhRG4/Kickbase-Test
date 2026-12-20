@@ -1,14 +1,8 @@
 {
- "stand": "2026-12-20T14:08:17+00:00",
+ "stand": "2026-12-20T15:02:26+00:00",
  "spieltag": 14,
  "prognose_stand_vom": "2026-12-20T09:44:59+00:00",
  "spiele": [
-  {
-   "heim": "Freiburg",
-   "gast": "Stuttgart",
-   "anpfiff": "2026-12-20T14:30:00Z",
-   "aufstellung_bekannt": true
-  },
   {
    "heim": "Union Berlin",
    "gast": "Hoffenheim",
@@ -25,55 +19,65 @@
  "ausgeschlossen_von_hand": {},
  "challenges": [
   {
-   "name": "MML Daily Challenge",
+   "name": "Indeed Challenge",
    "regeln": {
     "anzahl": 6,
     "max_verein": 99,
-    "budget": 150000000.0,
+    "budget": 100000000,
     "kapitaen": true,
     "formationen_erlaubt": [
      [
       2,
       2,
       1
+     ],
+     [
+      2,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      2
      ]
     ],
-    "hinweis": "Wertung: die 5 besten Spieltage der Saison zählen"
+    "hinweis": null
    },
-   "spieler_im_pool": 129,
+   "spieler_im_pool": 84,
    "formationsvergleich": {
     "1-1-3": {
-     "erwartet": 745,
+     "erwartet": 733,
      "erlaubt": false
     },
     "1-2-2": {
-     "erwartet": 769,
-     "erlaubt": false
+     "erwartet": 740,
+     "erlaubt": true
     },
     "1-3-1": {
-     "erwartet": 784,
+     "erwartet": 735,
      "erlaubt": false
     },
     "2-1-2": {
-     "erwartet": 782,
-     "erlaubt": false
+     "erwartet": 754,
+     "erlaubt": true
     },
     "2-2-1": {
-     "erwartet": 797,
+     "erwartet": 754,
      "erlaubt": true
     },
     "3-1-1": {
-     "erwartet": 806,
+     "erwartet": 761,
      "erlaubt": false
     }
    },
    "teams": {
     "Ausgewogen": {
-     "formation": "2-2-1",
-     "kapitaen": "Maximilian Mittelstädt",
-     "preis_mio": 149.8,
-     "erwartet_gesamt": 797,
-     "streuung_ungefaehr": 120.0,
+     "formation": "2-1-2",
+     "kapitaen": "Vladimír Coufal",
+     "preis_mio": 99.9,
+     "erwartet_gesamt": 754,
+     "streuung_ungefaehr": 121.0,
      "spieler": [
       {
        "name": "Loris Karius",
@@ -90,232 +94,32 @@
        "aufstellung": null
       },
       {
-       "name": "Maximilian Mittelstädt",
+       "name": "Vladimír Coufal",
        "pos": 2,
-       "team_name": "Stuttgart",
-       "gegner": "Freiburg",
-       "heim": false,
-       "preis": 33.6,
-       "erwartet": 122,
-       "streuung": 46,
-       "einsatzchance": 0.69,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": "Startelf"
-      },
-      {
-       "name": "Matthias Ginter",
-       "pos": 2,
-       "team_name": "Freiburg",
-       "gegner": "Stuttgart",
-       "heim": true,
-       "preis": 31.1,
-       "erwartet": 121,
-       "streuung": 46,
-       "einsatzchance": 0.9,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": "Startelf"
-      },
-      {
-       "name": "Angelo Stiller",
-       "pos": 3,
-       "team_name": "Stuttgart",
-       "gegner": "Freiburg",
-       "heim": false,
-       "preis": 25.0,
-       "erwartet": 112,
-       "streuung": 43,
-       "einsatzchance": 0.8,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": "Startelf"
-      },
-      {
-       "name": "Maximilian Eggestein",
-       "pos": 3,
-       "team_name": "Freiburg",
-       "gegner": "Stuttgart",
-       "heim": true,
-       "preis": 25.6,
-       "erwartet": 108,
-       "streuung": 50,
-       "einsatzchance": 0.89,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": "Startelf"
-      },
-      {
-       "name": "Fisnik Asllani",
-       "pos": 4,
        "team_name": "Hoffenheim",
        "gegner": "Union Berlin",
        "heim": false,
-       "preis": 17.9,
-       "erwartet": 100,
-       "streuung": 60,
-       "einsatzchance": 0.8,
-       "liga_insider": 1,
-       "status": 0,
+       "preis": 24.2,
+       "erwartet": 118,
+       "streuung": 48,
+       "einsatzchance": 0.88,
+       "liga_insider": 2,
+       "status": 2,
        "aufstellung": null
-      }
-     ]
-    },
-    "Ausgewogen_ohne_Ligainsider_4_5": {
-     "formation": "2-2-1",
-     "kapitaen": "Maximilian Mittelstädt",
-     "preis_mio": 149.8,
-     "erwartet_gesamt": 797,
-     "streuung_ungefaehr": 120.0,
-     "spieler": [
+      },
       {
-       "name": "Loris Karius",
-       "pos": 1,
+       "name": "Nikola Katic",
+       "pos": 2,
        "team_name": "Schalke",
        "gegner": "M'gladbach",
        "heim": true,
-       "preis": 16.6,
-       "erwartet": 111,
-       "streuung": 47,
-       "einsatzchance": 0.91,
+       "preis": 14.4,
+       "erwartet": 105,
+       "streuung": 40,
+       "einsatzchance": 0.88,
        "liga_insider": 1,
        "status": 0,
        "aufstellung": null
-      },
-      {
-       "name": "Maximilian Mittelstädt",
-       "pos": 2,
-       "team_name": "Stuttgart",
-       "gegner": "Freiburg",
-       "heim": false,
-       "preis": 33.6,
-       "erwartet": 122,
-       "streuung": 46,
-       "einsatzchance": 0.69,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": "Startelf"
-      },
-      {
-       "name": "Matthias Ginter",
-       "pos": 2,
-       "team_name": "Freiburg",
-       "gegner": "Stuttgart",
-       "heim": true,
-       "preis": 31.1,
-       "erwartet": 121,
-       "streuung": 46,
-       "einsatzchance": 0.9,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": "Startelf"
-      },
-      {
-       "name": "Angelo Stiller",
-       "pos": 3,
-       "team_name": "Stuttgart",
-       "gegner": "Freiburg",
-       "heim": false,
-       "preis": 25.0,
-       "erwartet": 112,
-       "streuung": 43,
-       "einsatzchance": 0.8,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": "Startelf"
-      },
-      {
-       "name": "Maximilian Eggestein",
-       "pos": 3,
-       "team_name": "Freiburg",
-       "gegner": "Stuttgart",
-       "heim": true,
-       "preis": 25.6,
-       "erwartet": 108,
-       "streuung": 50,
-       "einsatzchance": 0.89,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": "Startelf"
-      },
-      {
-       "name": "Fisnik Asllani",
-       "pos": 4,
-       "team_name": "Hoffenheim",
-       "gegner": "Union Berlin",
-       "heim": false,
-       "preis": 17.9,
-       "erwartet": 100,
-       "streuung": 60,
-       "einsatzchance": 0.8,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": null
-      }
-     ]
-    },
-    "Sicher": {
-     "formation": "2-2-1",
-     "kapitaen": "Maximilian Mittelstädt",
-     "preis_mio": 137.1,
-     "erwartet_gesamt": 796,
-     "streuung_ungefaehr": 117.0,
-     "spieler": [
-      {
-       "name": "Loris Karius",
-       "pos": 1,
-       "team_name": "Schalke",
-       "gegner": "M'gladbach",
-       "heim": true,
-       "preis": 16.6,
-       "erwartet": 111,
-       "streuung": 47,
-       "einsatzchance": 0.91,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": null
-      },
-      {
-       "name": "Maximilian Mittelstädt",
-       "pos": 2,
-       "team_name": "Stuttgart",
-       "gegner": "Freiburg",
-       "heim": false,
-       "preis": 33.6,
-       "erwartet": 122,
-       "streuung": 46,
-       "einsatzchance": 0.69,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": "Startelf"
-      },
-      {
-       "name": "Matthias Ginter",
-       "pos": 2,
-       "team_name": "Freiburg",
-       "gegner": "Stuttgart",
-       "heim": true,
-       "preis": 31.1,
-       "erwartet": 121,
-       "streuung": 46,
-       "einsatzchance": 0.9,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": "Startelf"
-      },
-      {
-       "name": "Angelo Stiller",
-       "pos": 3,
-       "team_name": "Stuttgart",
-       "gegner": "Freiburg",
-       "heim": false,
-       "preis": 25.0,
-       "erwartet": 112,
-       "streuung": 43,
-       "einsatzchance": 0.8,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": "Startelf"
       },
       {
        "name": "Leon Avdullahu",
@@ -338,21 +142,35 @@
        "gegner": "Union Berlin",
        "heim": false,
        "preis": 17.9,
-       "erwartet": 100,
+       "erwartet": 101,
        "streuung": 60,
        "einsatzchance": 0.8,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Adam Daghim",
+       "pos": 4,
+       "team_name": "Hoffenheim",
+       "gegner": "Union Berlin",
+       "heim": false,
+       "preis": 13.8,
+       "erwartet": 93,
+       "streuung": 57,
+       "einsatzchance": 0.79,
        "liga_insider": 1,
        "status": 0,
        "aufstellung": null
       }
      ]
     },
-    "Mutig": {
-     "formation": "2-2-1",
-     "kapitaen": "Maximilian Mittelstädt",
-     "preis_mio": 145.0,
-     "erwartet_gesamt": 787,
-     "streuung_ungefaehr": 127.0,
+    "Ausgewogen_ohne_Ligainsider_4_5": {
+     "formation": "2-1-2",
+     "kapitaen": "Vladimír Coufal",
+     "preis_mio": 99.9,
+     "erwartet_gesamt": 754,
+     "streuung_ungefaehr": 121.0,
      "spieler": [
       {
        "name": "Loris Karius",
@@ -369,60 +187,46 @@
        "aufstellung": null
       },
       {
-       "name": "Maximilian Mittelstädt",
+       "name": "Vladimír Coufal",
        "pos": 2,
-       "team_name": "Stuttgart",
-       "gegner": "Freiburg",
+       "team_name": "Hoffenheim",
+       "gegner": "Union Berlin",
        "heim": false,
-       "preis": 33.6,
-       "erwartet": 122,
-       "streuung": 46,
-       "einsatzchance": 0.69,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": "Startelf"
-      },
-      {
-       "name": "Matthias Ginter",
-       "pos": 2,
-       "team_name": "Freiburg",
-       "gegner": "Stuttgart",
-       "heim": true,
-       "preis": 31.1,
-       "erwartet": 121,
-       "streuung": 46,
-       "einsatzchance": 0.9,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": "Startelf"
-      },
-      {
-       "name": "Chris Führich",
-       "pos": 3,
-       "team_name": "Stuttgart",
-       "gegner": "Freiburg",
-       "heim": false,
-       "preis": 23.2,
-       "erwartet": 107,
-       "streuung": 56,
-       "einsatzchance": 0.86,
-       "liga_insider": 1,
-       "status": 0,
-       "aufstellung": "Startelf"
-      },
-      {
-       "name": "Yuito Suzuki",
-       "pos": 3,
-       "team_name": "Freiburg",
-       "gegner": "Stuttgart",
-       "heim": true,
-       "preis": 22.7,
-       "erwartet": 103,
-       "streuung": 55,
-       "einsatzchance": 0.84,
+       "preis": 24.2,
+       "erwartet": 118,
+       "streuung": 48,
+       "einsatzchance": 0.88,
        "liga_insider": 2,
+       "status": 2,
+       "aufstellung": null
+      },
+      {
+       "name": "Nikola Katic",
+       "pos": 2,
+       "team_name": "Schalke",
+       "gegner": "M'gladbach",
+       "heim": true,
+       "preis": 14.4,
+       "erwartet": 105,
+       "streuung": 40,
+       "einsatzchance": 0.88,
+       "liga_insider": 1,
        "status": 0,
-       "aufstellung": "Startelf"
+       "aufstellung": null
+      },
+      {
+       "name": "Leon Avdullahu",
+       "pos": 3,
+       "team_name": "Hoffenheim",
+       "gegner": "Union Berlin",
+       "heim": false,
+       "preis": 13.0,
+       "erwartet": 107,
+       "streuung": 42,
+       "einsatzchance": 0.87,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
       },
       {
        "name": "Fisnik Asllani",
@@ -431,9 +235,209 @@
        "gegner": "Union Berlin",
        "heim": false,
        "preis": 17.9,
-       "erwartet": 100,
+       "erwartet": 101,
        "streuung": 60,
        "einsatzchance": 0.8,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Adam Daghim",
+       "pos": 4,
+       "team_name": "Hoffenheim",
+       "gegner": "Union Berlin",
+       "heim": false,
+       "preis": 13.8,
+       "erwartet": 93,
+       "streuung": 57,
+       "einsatzchance": 0.79,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      }
+     ]
+    },
+    "Sicher": {
+     "formation": "2-1-2",
+     "kapitaen": "Vladimír Coufal",
+     "preis_mio": 99.9,
+     "erwartet_gesamt": 754,
+     "streuung_ungefaehr": 121.0,
+     "spieler": [
+      {
+       "name": "Loris Karius",
+       "pos": 1,
+       "team_name": "Schalke",
+       "gegner": "M'gladbach",
+       "heim": true,
+       "preis": 16.6,
+       "erwartet": 111,
+       "streuung": 47,
+       "einsatzchance": 0.91,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Vladimír Coufal",
+       "pos": 2,
+       "team_name": "Hoffenheim",
+       "gegner": "Union Berlin",
+       "heim": false,
+       "preis": 24.2,
+       "erwartet": 118,
+       "streuung": 48,
+       "einsatzchance": 0.88,
+       "liga_insider": 2,
+       "status": 2,
+       "aufstellung": null
+      },
+      {
+       "name": "Nikola Katic",
+       "pos": 2,
+       "team_name": "Schalke",
+       "gegner": "M'gladbach",
+       "heim": true,
+       "preis": 14.4,
+       "erwartet": 105,
+       "streuung": 40,
+       "einsatzchance": 0.88,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Leon Avdullahu",
+       "pos": 3,
+       "team_name": "Hoffenheim",
+       "gegner": "Union Berlin",
+       "heim": false,
+       "preis": 13.0,
+       "erwartet": 107,
+       "streuung": 42,
+       "einsatzchance": 0.87,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Fisnik Asllani",
+       "pos": 4,
+       "team_name": "Hoffenheim",
+       "gegner": "Union Berlin",
+       "heim": false,
+       "preis": 17.9,
+       "erwartet": 101,
+       "streuung": 60,
+       "einsatzchance": 0.8,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Adam Daghim",
+       "pos": 4,
+       "team_name": "Hoffenheim",
+       "gegner": "Union Berlin",
+       "heim": false,
+       "preis": 13.8,
+       "erwartet": 93,
+       "streuung": 57,
+       "einsatzchance": 0.79,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      }
+     ]
+    },
+    "Mutig": {
+     "formation": "2-1-2",
+     "kapitaen": "Vladimír Coufal",
+     "preis_mio": 99.9,
+     "erwartet_gesamt": 754,
+     "streuung_ungefaehr": 121.0,
+     "spieler": [
+      {
+       "name": "Loris Karius",
+       "pos": 1,
+       "team_name": "Schalke",
+       "gegner": "M'gladbach",
+       "heim": true,
+       "preis": 16.6,
+       "erwartet": 111,
+       "streuung": 47,
+       "einsatzchance": 0.91,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Vladimír Coufal",
+       "pos": 2,
+       "team_name": "Hoffenheim",
+       "gegner": "Union Berlin",
+       "heim": false,
+       "preis": 24.2,
+       "erwartet": 118,
+       "streuung": 48,
+       "einsatzchance": 0.88,
+       "liga_insider": 2,
+       "status": 2,
+       "aufstellung": null
+      },
+      {
+       "name": "Nikola Katic",
+       "pos": 2,
+       "team_name": "Schalke",
+       "gegner": "M'gladbach",
+       "heim": true,
+       "preis": 14.4,
+       "erwartet": 105,
+       "streuung": 40,
+       "einsatzchance": 0.88,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Leon Avdullahu",
+       "pos": 3,
+       "team_name": "Hoffenheim",
+       "gegner": "Union Berlin",
+       "heim": false,
+       "preis": 13.0,
+       "erwartet": 107,
+       "streuung": 42,
+       "einsatzchance": 0.87,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Fisnik Asllani",
+       "pos": 4,
+       "team_name": "Hoffenheim",
+       "gegner": "Union Berlin",
+       "heim": false,
+       "preis": 17.9,
+       "erwartet": 101,
+       "streuung": 60,
+       "einsatzchance": 0.8,
+       "liga_insider": 1,
+       "status": 0,
+       "aufstellung": null
+      },
+      {
+       "name": "Adam Daghim",
+       "pos": 4,
+       "team_name": "Hoffenheim",
+       "gegner": "Union Berlin",
+       "heim": false,
+       "preis": 13.8,
+       "erwartet": 93,
+       "streuung": 57,
+       "einsatzchance": 0.79,
        "liga_insider": 1,
        "status": 0,
        "aufstellung": null
@@ -480,55 +484,31 @@
       "aufstellung": null
      },
      {
-      "name": "Mio Backhaus",
-      "verein": "Freiburg",
-      "gegner": "Stuttgart",
+      "name": "Frederik Rönnow",
+      "verein": "Union Berlin",
+      "gegner": "Hoffenheim",
       "heim": true,
-      "preis": 11.3,
-      "erwartet": 98,
-      "streuung": 48,
+      "preis": 12.1,
+      "erwartet": 93,
+      "streuung": 49,
       "einsatzchance": 0.91,
       "liga_insider": 1,
-      "aufstellung": "Startelf"
+      "aufstellung": null
      },
      {
-      "name": "Dennis Seimen",
-      "verein": "Stuttgart",
-      "gegner": "Freiburg",
+      "name": "Moritz Nicolas",
+      "verein": "M'gladbach",
+      "gegner": "Schalke",
       "heim": false,
-      "preis": 11.1,
-      "erwartet": 95,
-      "streuung": 51,
-      "einsatzchance": 0.4,
-      "liga_insider": 1,
-      "aufstellung": "Startelf"
+      "preis": 3.0,
+      "erwartet": 10,
+      "streuung": 43,
+      "einsatzchance": 0.09,
+      "liga_insider": 5,
+      "aufstellung": null
      }
     ],
     "Abwehr": [
-     {
-      "name": "Maximilian Mittelstädt",
-      "verein": "Stuttgart",
-      "gegner": "Freiburg",
-      "heim": false,
-      "preis": 33.6,
-      "erwartet": 122,
-      "streuung": 46,
-      "einsatzchance": 0.69,
-      "liga_insider": 1,
-      "aufstellung": "Startelf"
-     },
-     {
-      "name": "Matthias Ginter",
-      "verein": "Freiburg",
-      "gegner": "Stuttgart",
-      "heim": true,
-      "preis": 31.1,
-      "erwartet": 121,
-      "streuung": 46,
-      "einsatzchance": 0.9,
-      "liga_insider": 1,
-      "aufstellung": "Startelf"
-     },
      {
       "name": "Vladimír Coufal",
       "verein": "Hoffenheim",
@@ -564,57 +544,33 @@
       "einsatzchance": 0.88,
       "liga_insider": 1,
       "aufstellung": null
+     },
+     {
+      "name": "Hasan Kuruçay",
+      "verein": "Schalke",
+      "gegner": "M'gladbach",
+      "heim": true,
+      "preis": 10.0,
+      "erwartet": 91,
+      "streuung": 40,
+      "einsatzchance": 0.86,
+      "liga_insider": 1,
+      "aufstellung": null
+     },
+     {
+      "name": "Mats Rots",
+      "verein": "Hoffenheim",
+      "gegner": "Union Berlin",
+      "heim": false,
+      "preis": 6.7,
+      "erwartet": 74,
+      "streuung": 38,
+      "einsatzchance": 0.73,
+      "liga_insider": 1,
+      "aufstellung": null
      }
     ],
     "Mittelfeld": [
-     {
-      "name": "Angelo Stiller",
-      "verein": "Stuttgart",
-      "gegner": "Freiburg",
-      "heim": false,
-      "preis": 25.0,
-      "erwartet": 112,
-      "streuung": 43,
-      "einsatzchance": 0.8,
-      "liga_insider": 1,
-      "aufstellung": "Startelf"
-     },
-     {
-      "name": "Maximilian Eggestein",
-      "verein": "Freiburg",
-      "gegner": "Stuttgart",
-      "heim": true,
-      "preis": 25.6,
-      "erwartet": 108,
-      "streuung": 50,
-      "einsatzchance": 0.89,
-      "liga_insider": 1,
-      "aufstellung": "Startelf"
-     },
-     {
-      "name": "Yannik Engelhardt",
-      "verein": "Freiburg",
-      "gegner": "Stuttgart",
-      "heim": true,
-      "preis": 19.3,
-      "erwartet": 108,
-      "streuung": 48,
-      "einsatzchance": 0.86,
-      "liga_insider": 1,
-      "aufstellung": "Startelf"
-     },
-     {
-      "name": "Chris Führich",
-      "verein": "Stuttgart",
-      "gegner": "Freiburg",
-      "heim": false,
-      "preis": 23.2,
-      "erwartet": 107,
-      "streuung": 56,
-      "einsatzchance": 0.86,
-      "liga_insider": 1,
-      "aufstellung": "Startelf"
-     },
      {
       "name": "Leon Avdullahu",
       "verein": "Hoffenheim",
@@ -626,6 +582,54 @@
       "einsatzchance": 0.87,
       "liga_insider": 1,
       "aufstellung": null
+     },
+     {
+      "name": "Wouter Burger",
+      "verein": "Hoffenheim",
+      "gegner": "Union Berlin",
+      "heim": false,
+      "preis": 9.3,
+      "erwartet": 92,
+      "streuung": 45,
+      "einsatzchance": 0.55,
+      "liga_insider": 5,
+      "aufstellung": null
+     },
+     {
+      "name": "Alexander Prass",
+      "verein": "Hoffenheim",
+      "gegner": "Union Berlin",
+      "heim": false,
+      "preis": 15.5,
+      "erwartet": 89,
+      "streuung": 52,
+      "einsatzchance": 0.78,
+      "liga_insider": 3,
+      "aufstellung": null
+     },
+     {
+      "name": "Soufiane El-Faouzi",
+      "verein": "Schalke",
+      "gegner": "M'gladbach",
+      "heim": true,
+      "preis": 6.5,
+      "erwartet": 76,
+      "streuung": 46,
+      "einsatzchance": 0.82,
+      "liga_insider": 1,
+      "aufstellung": null
+     },
+     {
+      "name": "Florian Neuhaus",
+      "verein": "M'gladbach",
+      "gegner": "Schalke",
+      "heim": false,
+      "preis": 9.1,
+      "erwartet": 76,
+      "streuung": 48,
+      "einsatzchance": 0.84,
+      "liga_insider": 1,
+      "aufstellung": null
      }
     ],
     "Sturm": [
@@ -635,7 +639,7 @@
       "gegner": "Union Berlin",
       "heim": false,
       "preis": 17.9,
-      "erwartet": 100,
+      "erwartet": 101,
       "streuung": 60,
       "einsatzchance": 0.8,
       "liga_insider": 1,
@@ -648,7 +652,7 @@
       "heim": false,
       "preis": 13.8,
       "erwartet": 93,
-      "streuung": 56,
+      "streuung": 57,
       "einsatzchance": 0.79,
       "liga_insider": 1,
       "aufstellung": null
@@ -666,27 +670,27 @@
       "aufstellung": null
      },
      {
-      "name": "Ermedin Demirović",
-      "verein": "Stuttgart",
-      "gegner": "Freiburg",
-      "heim": false,
-      "preis": 17.2,
-      "erwartet": 83,
-      "streuung": 54,
-      "einsatzchance": 0.61,
-      "liga_insider": 3,
-      "aufstellung": "Startelf"
-     },
-     {
       "name": "Bambasé Conté",
       "verein": "Hoffenheim",
       "gegner": "Union Berlin",
       "heim": false,
       "preis": 10.7,
-      "erwartet": 79,
+      "erwartet": 80,
       "streuung": 54,
       "einsatzchance": 0.68,
       "liga_insider": 3,
+      "aufstellung": null
+     },
+     {
+      "name": "Adam Hložek",
+      "verein": "Hoffenheim",
+      "gegner": "Union Berlin",
+      "heim": false,
+      "preis": 8.3,
+      "erwartet": 76,
+      "streuung": 56,
+      "einsatzchance": 0.75,
+      "liga_insider": 1,
       "aufstellung": null
      }
     ]
@@ -694,35 +698,14 @@
   }
  ],
  "challenges_quelle": {
-  "von_kickbase_fuer_spieltag": 0,
+  "von_kickbase_fuer_spieltag": 1,
   "profile_je_liga": {
    "9": 1,
+   "1": 1,
    "3": 2
   }
  },
  "preis_leistung_top": [
-  {
-   "name": "Lukas Kübler",
-   "pos": 2,
-   "team_name": "Freiburg",
-   "gegner": "Stuttgart",
-   "preis": 1.2,
-   "erwartet": 80,
-   "streuung": 36,
-   "einsatzchance": 0.59,
-   "liga_insider": 3
-  },
-  {
-   "name": "Lucas Höler",
-   "pos": 4,
-   "team_name": "Freiburg",
-   "gegner": "Stuttgart",
-   "preis": 1.3,
-   "erwartet": 67,
-   "streuung": 42,
-   "einsatzchance": 0.55,
-   "liga_insider": 3
-  },
   {
    "name": "Woo-Yeong Jeong",
    "pos": 3,
@@ -785,7 +768,7 @@
    "gegner": "M'gladbach",
    "preis": 3.7,
    "erwartet": 60,
-   "streuung": 46,
+   "streuung": 47,
    "einsatzchance": 0.62,
    "liga_insider": 2
   },
@@ -795,7 +778,7 @@
    "team_name": "Union Berlin",
    "gegner": "Hoffenheim",
    "preis": 4.0,
-   "erwartet": 62,
+   "erwartet": 63,
    "streuung": 43,
    "einsatzchance": 0.81,
    "liga_insider": 2
@@ -823,15 +806,37 @@
    "liga_insider": 2
   },
   {
-   "name": "Atakan Karazor",
-   "pos": 3,
-   "team_name": "Stuttgart",
-   "gegner": "Freiburg",
-   "preis": 6.0,
-   "erwartet": 78,
-   "streuung": 39,
-   "einsatzchance": 0.74,
+   "name": "Derrick Köhn",
+   "pos": 2,
+   "team_name": "Union Berlin",
+   "gegner": "Hoffenheim",
+   "preis": 3.6,
+   "erwartet": 49,
+   "streuung": 38,
+   "einsatzchance": 0.71,
+   "liga_insider": 5
+  },
+  {
+   "name": "Moussa Sylla",
+   "pos": 4,
+   "team_name": "Schalke",
+   "gegner": "M'gladbach",
+   "preis": 3.2,
+   "erwartet": 44,
+   "streuung": 44,
+   "einsatzchance": 0.55,
    "liga_insider": 2
+  },
+  {
+   "name": "Robin Gosens",
+   "pos": 2,
+   "team_name": "Schalke",
+   "gegner": "M'gladbach",
+   "preis": 6.0,
+   "erwartet": 73,
+   "streuung": 42,
+   "einsatzchance": 0.76,
+   "liga_insider": 1
   }
  ],
  "hinweise": [
