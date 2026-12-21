@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21T09:51:11+00:00",
+ "stand": "2026-12-21T12:43:03+00:00",
  "spieltag": 15,
  "prognose_stand_vom": "2026-12-20T09:44:59+00:00",
  "spiele": [
@@ -101,7 +101,7 @@
      "erlaubt": false
     },
     "2-1-2": {
-     "erwartet": 952,
+     "erwartet": 951,
      "erlaubt": true
     },
     "2-2-1": {
@@ -304,7 +304,7 @@
      "formation": "2-2-1",
      "kapitaen": "Aleksandar Pavlović",
      "preis_mio": 149.6,
-     "erwartet_gesamt": 960,
+     "erwartet_gesamt": 959,
      "streuung_ungefaehr": 127.0,
      "spieler": [
       {
