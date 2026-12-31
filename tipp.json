@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30T19:56:16+00:00",
+ "stand": "2026-12-31T19:59:28+00:00",
  "spieltag": 15,
  "prognose_stand_vom": "2026-12-30T19:46:31+00:00",
  "spiele": [
@@ -605,7 +605,7 @@
       "gegner": "Augsburg",
       "heim": true,
       "preis": 34.5,
-      "erwartet": 135,
+      "erwartet": 133,
       "streuung": 52,
       "einsatzchance": 0.85,
       "liga_insider": null,
@@ -787,7 +787,7 @@
      "erlaubt": true
     },
     "3-1-1": {
-     "erwartet": 1027,
+     "erwartet": 1026,
      "erlaubt": false
     }
    },
@@ -1283,7 +1283,7 @@
       "gegner": "Augsburg",
       "heim": true,
       "preis": 34.7,
-      "erwartet": 135,
+      "erwartet": 133,
       "streuung": 52,
       "einsatzchance": 0.85,
       "liga_insider": null,
