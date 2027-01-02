@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31T19:59:28+00:00",
+ "stand": "2027-01-02T00:39:30+00:00",
  "spieltag": 15,
  "prognose_stand_vom": "2026-12-30T19:46:31+00:00",
  "spiele": [
@@ -86,7 +86,7 @@
     ],
     "hinweis": null
    },
-   "spieler_im_pool": 383,
+   "spieler_im_pool": 381,
    "formationsvergleich": {
     "1-1-3": {
      "erwartet": 1007,
